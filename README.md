@@ -1,4 +1,4 @@
-# Analysis and Prediction of Cybersecurity Incidents Using Data Analytics and Machine Learning
+# Analysis and Prediction of Cybersecurity Incidents Using DataAnalytics and Machine Learning
 
 [Open Incident Atlas](https://cyber-incident-prediction.exoticlight64.chatgpt.site)
 
